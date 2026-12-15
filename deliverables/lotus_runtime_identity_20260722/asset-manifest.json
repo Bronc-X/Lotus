@@ -1,0 +1,179 @@
+{
+  "schema": "lotus.identity.v1",
+  "status": "canonical",
+  "identity": "LOTUS Runtime Wordmark",
+  "version": "2026-07-22",
+  "source": {
+    "reference": "User-supplied LOTUS Runtime Wordmark lockup",
+    "lottie": "animation/lotus-runtime-wordmark-master.json",
+    "static_generator": "tools/build-static-assets.mjs",
+    "raster_generator": "tools/render-png-assets.mjs"
+  },
+  "visual_contract": {
+    "ink": "#0A0B0D",
+    "paper": "#F6F6F4",
+    "sync_green": "#7BCA71",
+    "renderer": "SVG",
+    "wordmark": "White geometric LOTUS with a green square kernel inside O",
+    "animation": {
+      "canvas": "1600x420",
+      "fps": 30,
+      "frames": 180,
+      "states": [
+        "IDLE",
+        "BOOT O",
+        "RESOLVE LT",
+        "ROUTE US",
+        "VERIFY",
+        "COMPLETE"
+      ]
+    }
+  },
+  "usage": {
+    "dark_surface": "assets/lotus-runtime-wordmark-paper.svg",
+    "light_surface": "assets/lotus-runtime-wordmark-ink.svg",
+    "symbol": "assets/lotus-runtime-symbol-paper.svg",
+    "app_icon": "assets/lotus-runtime-app-icon.svg",
+    "motion": "animation/lotus-runtime-wordmark-master.json",
+    "pdf_header": "assets/lotus-runtime-pdf-header-light.svg",
+    "pdf_cover": "assets/lotus-runtime-pdf-cover-light.png"
+  },
+  "supersedes": [
+    "deliverables/toni_lotus_visual_system_20260618",
+    "deliverables/lotus_logo_vi_image2_refine_1_3_20260617/01A-kernel-lotus-executive.png"
+  ],
+  "files": {
+    "assets/favicon-128.png": {
+      "bytes": 841,
+      "sha256": "cef005cb497909d784d312367ff2f9ddcb02def7a7559505fd53806a486831f5"
+    },
+    "assets/favicon-16.png": {
+      "bytes": 191,
+      "sha256": "9d62d324ba09ccaa46ba5627bb9e4b049ca39f5fa915d45ae4e0615e406c16f0"
+    },
+    "assets/favicon-256.png": {
+      "bytes": 2393,
+      "sha256": "f073af2fa53e4122863d4c2b4bce6cabf198bad71bc1017437b196f6f6e12d5e"
+    },
+    "assets/favicon-32.png": {
+      "bytes": 293,
+      "sha256": "2692e445d8ac1a2754c3c4c93e6fb67dee1205c542c26c02d4e96635304aec04"
+    },
+    "assets/favicon-512.png": {
+      "bytes": 8439,
+      "sha256": "5b773e5d7781b7df7922a87f02e83372ff4b3674385fb8750fea77729a69a44c"
+    },
+    "assets/favicon-64.png": {
+      "bytes": 472,
+      "sha256": "c3f9b4bf10eb5acb29b941fceac56ffd833c92b955eb96e3e6120b8cf4b8edbf"
+    },
+    "assets/favicon.svg": {
+      "bytes": 647,
+      "sha256": "684c5b00fd09773aa94af47ecfad25a970aea8a2cc01bff0339d933772a0fee6"
+    },
+    "assets/lotus-runtime-app-icon-512.png": {
+      "bytes": 8439,
+      "sha256": "5b773e5d7781b7df7922a87f02e83372ff4b3674385fb8750fea77729a69a44c"
+    },
+    "assets/lotus-runtime-app-icon.svg": {
+      "bytes": 648,
+      "sha256": "06fb489163fb9ab0a026fa9547a2955b4789a28183ee58fecf607fa7a7a16cd0"
+    },
+    "assets/lotus-runtime-hero.png": {
+      "bytes": 79784,
+      "sha256": "5e022db753bcd5189b09397b65c24f775d3624714f70203836d387ef8416e516"
+    },
+    "assets/lotus-runtime-hero.svg": {
+      "bytes": 9127,
+      "sha256": "43a7c31001079786eb1d84a2ba31090f9376e8d9aeca3e9d4c334df44bc7e0e0"
+    },
+    "assets/lotus-runtime-pdf-cover-light.png": {
+      "bytes": 78789,
+      "sha256": "5572575ac76e963d79ee8ae988e20689e913a02a0e7792707650d94bfc6d9e17"
+    },
+    "assets/lotus-runtime-pdf-cover-light.svg": {
+      "bytes": 2912,
+      "sha256": "cf5003ba802db03a665828a773044760e1d5960eace5ad75f7a997c6fe647131"
+    },
+    "assets/lotus-runtime-pdf-header-light.png": {
+      "bytes": 9768,
+      "sha256": "4f349fa437c1c17cb0e6491ab487463fed20414d816ce08e1d6421418358226b"
+    },
+    "assets/lotus-runtime-pdf-header-light.svg": {
+      "bytes": 1985,
+      "sha256": "d05e561754bd1edc19143095c16e81bd06a2ff452796bd40d41010e8bcb51a0a"
+    },
+    "assets/lotus-runtime-pdf-lockup-light.png": {
+      "bytes": 13328,
+      "sha256": "8b9e55d7938122cb9c0a97604b0645c783c2489dafd276bbd2c0baa69dace0b7"
+    },
+    "assets/lotus-runtime-pdf-lockup-light.svg": {
+      "bytes": 1365,
+      "sha256": "1aa85a378fea803231477ca346040d9926af53e5e6d2160012e55edf3969efcd"
+    },
+    "assets/lotus-runtime-project-card.png": {
+      "bytes": 65714,
+      "sha256": "2c252757a4b87f235d51eba0fa3f24f81e093381a9ff1b89f57504d98f93aa30"
+    },
+    "assets/lotus-runtime-project-card.svg": {
+      "bytes": 7913,
+      "sha256": "69c194babf85809952308dd03f7712f64e13d4e39a5cf28385240e83318ea3b5"
+    },
+    "assets/lotus-runtime-social-card.png": {
+      "bytes": 65714,
+      "sha256": "2c252757a4b87f235d51eba0fa3f24f81e093381a9ff1b89f57504d98f93aa30"
+    },
+    "assets/lotus-runtime-social-card.svg": {
+      "bytes": 7913,
+      "sha256": "69c194babf85809952308dd03f7712f64e13d4e39a5cf28385240e83318ea3b5"
+    },
+    "assets/lotus-runtime-symbol-ink.png": {
+      "bytes": 7229,
+      "sha256": "abd43ba06e4ccb7d81e904d26cabeca42f50fab08936a687d6301ac517272794"
+    },
+    "assets/lotus-runtime-symbol-ink.svg": {
+      "bytes": 482,
+      "sha256": "a906a45d47301d464725a81a049988b9dc357a14ae1136a0469e0a76fa79a40c"
+    },
+    "assets/lotus-runtime-symbol-paper.png": {
+      "bytes": 7036,
+      "sha256": "5f539a863f96e3fa9c866895ce2fde5b9765dd1b8d1d9e576eb8b2dc744bf6f0"
+    },
+    "assets/lotus-runtime-symbol-paper.svg": {
+      "bytes": 481,
+      "sha256": "0ead15e95630f5b19bb8f488b346128837928a00c692dd98ae234cccab2b32d1"
+    },
+    "assets/lotus-runtime-visual-system-board.png": {
+      "bytes": 99231,
+      "sha256": "4320cb8b71a193b7682ddbd2d2d2dcaba07257c1e5017897c78bb2337ec61adb"
+    },
+    "assets/lotus-runtime-visual-system-board.svg": {
+      "bytes": 11862,
+      "sha256": "78db0b5ef97aade61a043a9b719d2455d79a5588ff118973c5f6adab0cad0dbc"
+    },
+    "assets/lotus-runtime-wordmark-ink.png": {
+      "bytes": 14939,
+      "sha256": "7dcde402500a388f08b49cc80f10179cb564db2b110afbd3a23d7a7d48b80297"
+    },
+    "assets/lotus-runtime-wordmark-ink.svg": {
+      "bytes": 1379,
+      "sha256": "fdd3c3d5c9e4b8b49ff7462b0ed5049406c36c18fb8ca3f7f9be245e88022ada"
+    },
+    "assets/lotus-runtime-wordmark-on-ink.png": {
+      "bytes": 23873,
+      "sha256": "47c75ff22af220f66476c332f44b28ca31ffb7277254462c3a9f2a31d83883f1"
+    },
+    "assets/lotus-runtime-wordmark-on-ink.svg": {
+      "bytes": 1416,
+      "sha256": "55de7d423aa72be1b07d441862148810426c15622f6ecfa5fea01917f05805df"
+    },
+    "assets/lotus-runtime-wordmark-paper.png": {
+      "bytes": 15004,
+      "sha256": "4e1f6c31056ed1b2829fc5450ab426f4bdbeedd2d3d5008b9aa337ff8fe54265"
+    },
+    "assets/lotus-runtime-wordmark-paper.svg": {
+      "bytes": 1378,
+      "sha256": "bf5f7980ad0fb583fc9940d59ca79e4133b41b0f69992bca5f8772c69d83a576"
+    }
+  }
+}

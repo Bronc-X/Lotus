@@ -31,6 +31,7 @@
 
 - 不泄露密钥、令牌、个人数据或受限内容，不把凭据写入代码、日志、提交或聊天。
 - 不新增静默失败、硬编码本机路径或无解释的 `TODO` / `FIXME`。
+- Windows 下执行任意 gstack 无扩展名 `bin/gstack-*` 脚本时，必须显式通过 Git for Windows 的 `bash.exe`。PowerShell 先解析 `$gitBash = Join-Path $env:ProgramFiles 'Git\bin\bash.exe'`，再执行 `& $gitBash <script> [args...]`；禁止直接 `& <script>`、`Start-Process <script>` 或使用 `C:\Windows\System32\bash.exe`，找不到 Git Bash 时明确报错。
 - 用户可见的异步流程应覆盖进行中、成功、失败和无结果状态；仅在当前功能涉及这些状态时适用。
 - 验证以项目已有命令为准；没有项目规则时选择最便宜但可信的检查。
 

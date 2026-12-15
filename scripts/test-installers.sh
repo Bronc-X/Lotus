@@ -182,6 +182,13 @@ test_codex_conversion_with_stubbed_gstack() {
   [ ! -e "$tmp/home/.codex/skills/agent-training-loop.md" ] || fail "retired legacy skill still installed"
   assert_file_contains "$tmp/home/.codex/skills/anysearch/SKILL.md" "## Route"
   assert_file_contains "$tmp/home/.codex/skills/anysearch/SKILL.md" "One information need gets one primary route"
+  assert_file_contains "$tmp/home/.codex/skills/insights/SKILL.md" "scripts/insights_report.py"
+  [ -f "$tmp/home/.codex/skills/insights/scripts/insights_report.py" ] ||
+    fail "missing Codex insights report parser"
+  [ -f "$tmp/home/.codex/skills/insights/scripts/test_insights_report.py" ] ||
+    fail "missing Codex insights parser tests"
+  [ ! -e "$tmp/home/.codex/skills/insights.md" ] ||
+    fail "insights should be installed as a package, not a flat legacy file"
   assert_file_contains "$tmp/home/.codex/skills/anysearch/runtime.conf" "scripts/anysearch_cli"
   [ -f "$tmp/home/.codex/skills/anysearch/scripts/anysearch_cli.py" ] || fail "missing Codex anysearch CLI"
   [ ! -e "$tmp/home/.codex/skills/anysearch/.env" ] || fail "Codex anysearch .env should not be installed"

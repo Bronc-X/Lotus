@@ -17,6 +17,19 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- Added the canonical `LOTUS Runtime Wordmark` identity package with deterministic SVG, PNG, PDF, favicon, project-card, visual-system, and Lottie outputs.
+- Added `brand/current.json` as the stable machine-readable pointer for future Lotus-branded projects.
+- Added conditional Lotus brand rules to the Next.js, Vite, and HTML project templates.
+
+### Changed
+
+- Archived the 2026-06-18 Petal Pink and serif Lotus x Toni visual system as historical delivery evidence.
+- Updated the brand-kit workflow so Lotus briefs must use the current geometric wordmark, Sync Green kernel, and motion master.
+
 ## [1.1.16] - 2026-08-30
 
 ### Added

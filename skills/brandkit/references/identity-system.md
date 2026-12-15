@@ -1,5 +1,20 @@
 # Identity system
 
+## Lotus canonical identity
+
+When the brief is for Lotus, Bronc-X Lotus, or Lotus x Toni, use the repository's current identity instead of inventing a new logo or reviving an archived system.
+
+- Current identity: `LOTUS Runtime Wordmark`
+- Current version: `2026-07-22`
+- Ink: `#0A0B0D`
+- Paper: `#F6F6F4`
+- Sync Green: `#7BCA71`
+- Wordmark: five geometric letters with an independent green square kernel inside `O`
+- Motion source: six states named `IDLE`, `BOOT O`, `RESOLVE LT`, `ROUTE US`, `VERIFY`, and `COMPLETE`
+- Repository pointer: `brand/current.json`
+
+Petal Pink, serif Lotus x Toni lockups, the old flower mark, and `01A-kernel-lotus-executive.png` are historical only. Derive new Lotus assets from the current vector and Lottie masters.
+
 Translate the brief into a compact system:
 
 1. Brand premise: audience, problem, promise, personality, proof, and contexts where the identity appears.

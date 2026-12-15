@@ -1,0 +1,23 @@
+{
+  "schema": "lotus.brand-pointer.v1",
+  "status": "canonical",
+  "identity": "LOTUS Runtime Wordmark",
+  "version": "2026-07-22",
+  "package": "deliverables/lotus_runtime_identity_20260722",
+  "manifest": "deliverables/lotus_runtime_identity_20260722/asset-manifest.json",
+  "tokens": {
+    "ink": "#0A0B0D",
+    "paper": "#F6F6F4",
+    "syncGreen": "#7BCA71"
+  },
+  "defaultAssets": {
+    "darkSurface": "deliverables/lotus_runtime_identity_20260722/assets/lotus-runtime-wordmark-paper.svg",
+    "lightSurface": "deliverables/lotus_runtime_identity_20260722/assets/lotus-runtime-wordmark-ink.svg",
+    "symbol": "deliverables/lotus_runtime_identity_20260722/assets/lotus-runtime-symbol-paper.svg",
+    "motion": "deliverables/lotus_runtime_identity_20260722/animation/lotus-runtime-wordmark-master.json"
+  },
+  "archivedPackages": [
+    "deliverables/toni_lotus_visual_system_20260618",
+    "deliverables/lotus_logo_vi_image2_refine_1_3_20260617"
+  ]
+}

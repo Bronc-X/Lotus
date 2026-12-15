@@ -1,5 +1,7 @@
 # Lotus ? Toni Visual System Deliverables
 
+> Archived historical delivery. Superseded on `2026-07-22` by `../lotus_runtime_identity_20260722`. Do not use this package as the current logo or VI source.
+
 Open these first:
 
 - `boards/toni-lotus-visual-system-board-v2-dark-logo.png` - full visual system board using the selected exact logo

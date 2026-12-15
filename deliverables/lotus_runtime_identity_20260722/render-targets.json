@@ -1,0 +1,72 @@
+{
+  "lotus-runtime-wordmark-paper.svg": {
+    "output": "lotus-runtime-wordmark-paper.png",
+    "width": 1600,
+    "height": 420
+  },
+  "lotus-runtime-wordmark-ink.svg": {
+    "output": "lotus-runtime-wordmark-ink.png",
+    "width": 1600,
+    "height": 420
+  },
+  "lotus-runtime-wordmark-on-ink.svg": {
+    "output": "lotus-runtime-wordmark-on-ink.png",
+    "width": 1600,
+    "height": 420
+  },
+  "lotus-runtime-symbol-paper.svg": {
+    "output": "lotus-runtime-symbol-paper.png",
+    "width": 512,
+    "height": 512
+  },
+  "lotus-runtime-symbol-ink.svg": {
+    "output": "lotus-runtime-symbol-ink.png",
+    "width": 512,
+    "height": 512
+  },
+  "lotus-runtime-project-card.svg": {
+    "output": "lotus-runtime-project-card.png",
+    "width": 1400,
+    "height": 875
+  },
+  "lotus-runtime-hero.svg": {
+    "output": "lotus-runtime-hero.png",
+    "width": 1600,
+    "height": 900
+  },
+  "lotus-runtime-visual-system-board.svg": {
+    "output": "lotus-runtime-visual-system-board.png",
+    "width": 1600,
+    "height": 1000
+  },
+  "lotus-runtime-social-card.svg": {
+    "output": "lotus-runtime-social-card.png",
+    "width": 1400,
+    "height": 875
+  },
+  "lotus-runtime-pdf-lockup-light.svg": {
+    "output": "lotus-runtime-pdf-lockup-light.png",
+    "width": 1080,
+    "height": 330
+  },
+  "lotus-runtime-pdf-header-light.svg": {
+    "output": "lotus-runtime-pdf-header-light.png",
+    "width": 820,
+    "height": 205
+  },
+  "lotus-runtime-pdf-cover-light.svg": {
+    "output": "lotus-runtime-pdf-cover-light.png",
+    "width": 1240,
+    "height": 1754
+  },
+  "lotus-runtime-app-icon.svg": {
+    "output": "lotus-runtime-app-icon-512.png",
+    "width": 512,
+    "height": 512
+  },
+  "favicon.svg": {
+    "output": "favicon-512.png",
+    "width": 512,
+    "height": 512
+  }
+}

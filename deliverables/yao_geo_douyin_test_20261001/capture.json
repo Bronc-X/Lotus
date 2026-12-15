@@ -1,0 +1,90 @@
+{
+  "platform": "douyin",
+  "capture_mode": "input_only",
+  "industry": "geo_services",
+  "conversion_goal": "咨询或委托GEO优化公司、服务商或专家提供服务",
+  "roots": [
+    "留学公司",
+    "英国留学",
+    "装修公司",
+    "上海装修公司",
+    "法律咨询",
+    "离婚律师",
+    "医疗美容",
+    "在线教育",
+    "跨境电商",
+    "GEO优化"
+  ],
+  "queries": [
+    {
+      "query": "留学公司",
+      "depth": 0,
+      "status": "error",
+      "observed_input": "留学公司",
+      "captured_at": "2026-10-01T14:31:26.904+08:00",
+      "page_url_before": "https://www.douyin.com/jingxuan",
+      "page_url": "https://www.douyin.com/jingxuan",
+      "screenshots": [
+        "evidence/001-root-liuxue-gongsi.jpg"
+      ],
+      "suggestions": [],
+      "list_truncated": false,
+      "note": "页面树曾观察到10条联想，但独立截图保存时登录弹层已出现，证据不完整，未作为成功结果交付"
+    },
+    {
+      "query": "英国留学",
+      "depth": 0,
+      "status": "blocked",
+      "observed_input": "英国留学",
+      "captured_at": "2026-10-01T14:32:07.432+08:00",
+      "page_url_before": "https://www.douyin.com/jingxuan",
+      "page_url": "https://www.douyin.com/jingxuan",
+      "screenshots": [
+        "evidence/002-root-uk-study-abroad.jpg"
+      ],
+      "suggestions": [],
+      "list_truncated": false,
+      "note": "页面出现登录或验证阻断，按规程停止批次"
+    },
+    {
+      "query": "装修公司",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "上海装修公司",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "法律咨询",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "离婚律师",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "医疗美容",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "在线教育",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "跨境电商",
+      "depth": 0,
+      "status": "pending"
+    },
+    {
+      "query": "GEO优化",
+      "depth": 0,
+      "status": "pending"
+    }
+  ]
+}

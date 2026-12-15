@@ -2,6 +2,17 @@
 
 Lotus 为 **Codex、Claude Code 和 DSH next** 提供全局工作规则、任务型 skills 和 `/` 菜单配置。
 
+## 当前品牌真源
+
+Lotus 当前唯一品牌真源是 **LOTUS Runtime Wordmark**，版本 `2026-07-22`。
+
+- 稳定指针：[brand/current.json](brand/current.json)
+- 使用说明：[brand/README.md](brand/README.md)
+- 版本化资产包：[deliverables/lotus_runtime_identity_20260722](deliverables/lotus_runtime_identity_20260722)
+- 动态母版：`animation/lotus-runtime-wordmark-master.json`
+
+当前视觉只使用 Ink `#0A0B0D`、Paper `#F6F6F4` 与 Sync Green `#7BCA71`。旧 Petal Pink、衬线 Lotus x Toni 锁定和 `01A-kernel-lotus-executive.png` 已归档，不再用于新项目和新物料。
+
 ## 让 AI 安装或更新
 
 把下面这段交给正在使用的编码助手：

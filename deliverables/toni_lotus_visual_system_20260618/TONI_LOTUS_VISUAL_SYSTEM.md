@@ -1,5 +1,7 @@
 # Lotus ? Toni 视觉系统
 
+> 归档历史版本。`2026-07-22` 起由 `../lotus_runtime_identity_20260722` 的 **LOTUS Runtime Wordmark** 取代，不再用于新项目、新物料或未来品牌延展。
+
 版本：2026-06-18 v3  
 视觉母版：`01A-kernel-lotus-executive.png`
 
