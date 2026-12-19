@@ -1,9 +1,9 @@
 {
   "repo": "garrytan/gstack",
   "branch": "main",
-  "version": "1.1.1.0",
-  "commit": "e3c961d00f24334066b4caeb57634c012a346c00",
-  "commit_date": "2026-04-18T15:58:59Z",
-  "commit_subject": "fix(ship): detect + repair VERSION/package.json drift in Step 12 (v1.1.1.0) (#1063)",
-  "tracked_at_utc": "2026-04-19T00:00:00Z"
+  "version": "1.113.1.0",
+  "commit": "919b0d549f12725ac7c5fcc0931e1345308a1f46",
+  "commit_date": "2026-12-19T05:06:27Z",
+  "commit_subject": "Report non-scoring runs and failure causes in the weekly mutation report (#5643)",
+  "tracked_at_utc": "2026-12-19T05:08:13Z"
 }
