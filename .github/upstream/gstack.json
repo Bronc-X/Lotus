@@ -1,9 +1,9 @@
 {
   "repo": "garrytan/gstack",
   "branch": "main",
-  "version": "1.1.1.0",
-  "commit": "e3c961d00f24334066b4caeb57634c012a346c00",
-  "commit_date": "2026-04-18T15:58:59Z",
-  "commit_subject": "fix(ship): detect + repair VERSION/package.json drift in Step 12 (v1.1.1.0) (#1063)",
-  "tracked_at_utc": "2026-04-19T00:00:00Z"
+  "version": "1.115.0.0",
+  "commit": "9c3528584d586a20ad2551523e44243560bc527e",
+  "commit_date": "2026-12-26T11:52:06Z",
+  "commit_subject": "/gstack-ship is one short page: six steps, no reviewer for what a revert undoes (#5897)",
+  "tracked_at_utc": "2026-12-26T12:59:02Z"
 }
